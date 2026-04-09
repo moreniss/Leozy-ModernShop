@@ -1,0 +1,131 @@
+:root {
+    --brand-orange: #FF5E13;
+    --brand-yellow-bg: #FFFBEB;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f9fafb;
+}
+
+.header-bg {
+    background-color: #FFFDD0;
+    box-shadow: 0 2px 4px 0 rgba(0,0,0,.2);
+}
+
+.header-bgg {
+    background-color: #FFFDD0;
+}
+
+.header-bgg h3 {
+    color: orangered;
+}
+
+.footer h2 {
+    background: none;
+    padding-top: 40px;
+    color: orangered;
+    font-weight: 900;
+}
+
+.flex h1 {
+    color: orangered;
+}
+
+.brand-text {
+    color: #EAB308;
+    font-weight: 800;
+}
+
+.relative input {
+    width: 700px;
+    /* border-color: lightslategray; */
+    padding: 10px 15px;
+    border: none;
+    margin-left: 70px;
+    /* border-radius: 12px; */
+}
+
+
+.Sidebar {
+    /* width: 220px; */
+    height: 100%;
+    background-color: white;
+    min-height: 100px;
+    margin: 10px;
+    padding: 20px;
+    border-right: 1px solid  #eee;
+    position: sticky;
+    top: 0;
+    left: 0;
+    border-top-right-radius: 12px;
+    border-bottom-right-radius: 12px;
+    box-shadow: 5px 0px 10px rgba(0, 0, 0, 0.07); 
+}
+
+.hero-gradient {
+    background: linear-gradient(135deg, #FF9D42 0%, #FF5E13 50%, #D82B2B 100%);
+    border-radius: 24px;
+}
+
+.product-card {
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+}
+
+/* Drawer Transitions */
+.drawer {
+    transition: transform 0.3s ease-in-out;
+    transform: translateX(100%);
+}
+
+.drawer.open {
+    transform: translateX(0);
+}
+
+.overlay {
+    display: none;
+    background: rgba(0,0,0,0.5);
+    z-index: 40;
+    backdrop-filter: blur(2px);
+}
+
+.overlay.active {
+    display: block;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+::-webkit-scrollbar-thumb {
+    background: #ccc;
+    border-radius: 10px;
+}
+
+.category-item.active {
+    color: var(--brand-orange);
+    font-weight: bold;
+}
+
+/* Animation Utilities */
+.animate-zoom-in {
+    animation: zoom-in 0.3s ease-out;
+}
+
+@keyframes zoom-in {
+    from {
+        opacity: 0;
+        transform: scale(0.95);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
